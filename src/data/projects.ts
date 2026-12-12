@@ -24,22 +24,22 @@ export const projects: Project[] = [
 		landing: "https://balakatha.app",
 	},
 	{
-		slug: "langlang",
-		name: "LangLang",
-		tagline: "Keep your family language in the family.",
+		slug: "craftyhands",
+		name: "Crafty Hands",
+		tagline: "Step-by-step animated paper crafts for children.",
 		description:
-			"Parents choose the words. Children listen, trace, and recognize them—one short lesson at a time.",
+			"A mobile-first web app with interactive 3D folding guides, 2D diagrams, read-aloud instructions, and offline support.",
 		status: "active",
-		landing: "https://langlang.parentsintech.org",
-		demo: "https://demo.langlang.parentsintech.org/kid",
+		landing: "https://craftyhands.app",
 	},
 	{
-		slug: "musicguru",
-		name: "MusicGuru",
-		tagline: "Gamified musical-instrument learning for children.",
+		slug: "helloguru",
+		name: "HelloGuru",
+		tagline:
+			"Learn Nepali letters and numbers through playful tracing, typing, and listening.",
 		description:
-			"A Flutter app with interactive piano lessons, progress tracking, achievements, and more instruments planned.",
+			"A cross-platform app for Android, Android TV, and iOS with Devanagari stroke guides, audio cues, and parent controls.",
 		status: "in-development",
-		repo: "https://github.com/parents-in-tech/musicguru",
+		landing: "https://helloguru.app",
 	},
 ];
